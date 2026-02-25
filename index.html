@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Calculadora Estructural - Fernando</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Cálculo de Propiedades: Perfil I</h1>
+    <p>Ingresa las dimensiones en milímetros (mm):</p>
+
+    <div class="contenedor-visual">
+        <div class="caja-visual">
+            <h3>Croquis de Nomenclatura</h3>
+            <img src="SECCIÓN VIGA W.png" alt="Esquema de Perfil I" class="imagen-perfil">
+        </div>
+
+        <div class="caja-visual">
+            <h3>Ubicación del Centroide</h3>
+            <canvas id="graficaCentroide" width="400" height="400"></canvas>
+        </div>
+    </div>
+
+    <div class="contenedor-datos">
+        <div>
+            <h3>Patín Superior</h3>
+            <label>Ancho del patín superior, TFw</label>
+            <input type="number" id="tfw" value="150">
+            
+            <label>Espesor del patín superior, TFt</label>
+            <input type="number" id="tft" value="16">
+
+            <h3>Alma</h3>
+            <label>Altura libre del alma, Wh</label>
+            <input type="number" id="wh" value="209">
+            
+            <label>Espesor del alma, Wt</label>
+            <input type="number" id="wt" value="6">
+        </div>
+
+        <div>
+            <h3>Patín Inferior</h3>
+            <label>Ancho del patín inferior, BFw</label>
+            <input type="number" id="bfw" value="200">
+            
+            <label>Espesor del patín inferior, BFt</label>
+            <input type="number" id="bft" value="25">
+            
+            <button id="btnCalcular">Calcular Propiedades</button>
+        </div>
+    </div>
+
+    <div class="resultados">
+        <h2>Resultados</h2>
+        <p>Área total: <span id="resultadoArea">0</span> mm²</p>
+        <p>Centroide en y: <span id="resultadoCentroide">0</span> mm</p>
+        <p>Ix centroidal: <span id="resultadoIx">0</span> mm⁴</p>
+        <p>Iy centroidal: <span id="resultadoIy">0</span> mm⁴</p>
+        <hr style="margin: 15px 0; border: 0; border-top: 1px solid #ccc;">
+        <p>Módulo Elástico Superior (Sxs): <span id="resultadoSxSup">0</span> mm³</p>
+        <p>Módulo Elástico Inferior (Sxi): <span id="resultadoSxInf">0</span> mm³</p>
+        <p><strong>Módulo Plástico (Zx): <span id="resultadoZx">0</span> mm³</strong></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
